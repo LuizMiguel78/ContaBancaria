@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace fase5
 {
-    class Banco
+    class Banco  
     {
         public string nome { get; set; }
         public string codigoBACEN { get; set; }

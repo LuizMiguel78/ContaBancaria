@@ -8,10 +8,6 @@ namespace fase5
 {
     public  class ContaCorrente : ContaBancaria
     {
-
-
         public override void CalcularTarifa() => saldo -= 15.00m;
-
-
     }
 }
